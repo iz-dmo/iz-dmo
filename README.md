@@ -63,3 +63,13 @@ with the goal of combining **technology + AI + finance** to build smarter, data-
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
 ![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white)
+
+## 🚀 Featured Projects
+
+| Project | Description | Tech Stack |
+|---|---|---|
+| EduCore | School Management System | Laravel, React, MySQL |
+| SME Copilot | AI-powered business assistant | AI, Gemini |
+| Sayin Eain | Sales and inventory management | Laravel, Telegram |
+
+More projects coming soon!
